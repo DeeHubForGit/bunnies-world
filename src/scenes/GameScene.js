@@ -824,7 +824,7 @@ export class GameScene extends Phaser.Scene {
     
     createFooterText() {
         // Add small footer text below toolbar (not in grid area)
-        const footerText = '© 2026 Dee Bath. Thanks to John Sherwood for your encouragement.';
+        const footerText = '© 2026 Dee Bath.  For my bright Bonnie and other children.';
         const gameHeight = this.getGameHeight();
         const gameWidth = this.getGameWidth();
         // Position near bottom, below toolbar
